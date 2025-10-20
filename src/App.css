@@ -1,0 +1,32 @@
+.top img{
+  width: 50px;
+}
+header{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: beige;
+  gap: 15px;
+
+}
+header ul{
+  display: flex;
+  padding: auto;
+  gap: 30px;
+  list-style: none;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+main{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;  
+}
+
+.imgRedeSocial{
+  width: 50px;}
+  .imgRedeSocials{
+    width: 50px;}
+.redesSociais{
+  display: flex ;
+}
